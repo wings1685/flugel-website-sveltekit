@@ -1,11 +1,10 @@
 <script lang="ts">
-	import type { ParagraphAttributes, DivAttributes } from "#lib/_global/types/components.ts";
-	import type { DeepGuard } from "#lib/_global/types/types.ts";
+	import type { DeepGuard, DomAttributes } from "#lib/_global/types/types.ts";
 	import "./Paragraph.sass";
 
-	type Props = (ParagraphAttributes & {
+	type Props = (DomAttributes['p'] & {
 		as?: 'p';
-	}) | (DivAttributes & {
+	}) | (DomAttributes['div'] & {
 		as: 'div';
 	});
 

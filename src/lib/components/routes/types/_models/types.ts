@@ -5,8 +5,8 @@ export type CodesProps = {
 	};
 	props: {
 		icon: string;
-		pageTitle: string;
 		types: string;
+		pageTitle: string;
 		group: string;
 	};
 	exclude: {

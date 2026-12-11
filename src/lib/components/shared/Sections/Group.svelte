@@ -1,10 +1,9 @@
 <script lang="ts">
 	import { untrack } from "svelte";
-	import type { Directions, DivAttributes, Sizes } from "#lib/_global/types/components.ts";
-	import type { DeepGuard } from "#lib/_global/types/types.ts";
+	import type { DeepGuard, Directions, Sizes, DomAttributes } from "#lib/_global/types/types.ts";
 	import "./Group.sass";
 
-	type Props = DivAttributes & {
+	type Props = DomAttributes['div'] & {
 		direction?: Directions;
 		marginSize?: Extract<Sizes, 'small' | 'medium' | 'large' | 'none'>;
 	};

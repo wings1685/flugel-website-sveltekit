@@ -12,5 +12,5 @@
 <Box>
 	<Paragraph>再帰的に Readonly を付与する DeepGuard 型を、コンポーネントの props や読み込みの戻り値の際に使用しています。</Paragraph>
 	<Highlight filename="types.ts" code={ props.types } />
-	<Highlight filename="Glass.tsx" code={ props.glass } />
+	<Highlight filename="Glass.svelte" code={ props.glass } />
 </Box>

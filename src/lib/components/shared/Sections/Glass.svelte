@@ -1,20 +1,23 @@
 <script lang="ts">
 	import { Section } from "./";
 	import { Icon } from "../Utils";
-	import type { AsDiv, AsSection, AsLink } from "#lib/_global/types/components.ts";
 	import type { ComponentProps } from "svelte";
-	import type { DeepGuard } from "#lib/_global/types/types.ts";
+	import type { DeepGuard, DomAttributes } from "#lib/_global/types/types.ts";
 	import "./Glass.sass";
 
 	type IconProps = Pick<ComponentProps<typeof Icon>, 'type'>;
 	type Props = {
 		mini?: boolean;
 		isDark?: boolean;
-	} & ( | AsDiv | AsSection | ( AsLink & {
+	} & ((DomAttributes['div'] & {
+		as: 'div';
+	}) | (DomAttributes['section'] & {
+		as?: 'section';
+	}) | (DomAttributes['a'] & {
+		as: 'a';
 		href: string;
 		icon?: IconProps['type'];
-		target?: '_blank';
-	}) );
+	}));
 	const props: DeepGuard<Props> = $props();
 </script>
 {#if props.as === 'a'}

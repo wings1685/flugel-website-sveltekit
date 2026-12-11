@@ -10,8 +10,8 @@ export const load = async () => {
 	const glassDeepGuard = await getHighlightedCode(codeDeepGuard.glass);
 
 	const iconProps = await getHighlightedCode(unescapeTag(codeProps.icon));
-	const pageTitleProps = await getHighlightedCode(unescapeTag(codeProps.pageTitle));
 	const typesProps = await getHighlightedCode(codeProps.types);
+	const pageTitleProps = await getHighlightedCode(unescapeTag(codeProps.pageTitle));
 	const groupProps = await getHighlightedCode(codeProps.group);
 
 	const glassExclude = await getHighlightedCode(unescapeTag(codeExclude.glass));
@@ -23,8 +23,8 @@ export const load = async () => {
 		},
 		props: {
 			icon: iconProps,
-			pageTitle: pageTitleProps,
 			types: typesProps,
+			pageTitle: pageTitleProps,
 			group: groupProps,
 		},
 		exclude: {

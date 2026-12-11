@@ -11,5 +11,5 @@
 </script>
 <Box>
 	<Paragraph>コンポーネントが div や a など複数の要素で展開する際は、div を指定する場合は href を渡さないよう、逆に a を指定する場合は href が必須であるような、排他的型制御を行っています。</Paragraph>
-	<Highlight filename="Glass.tsx" code={ props.glass } />
+	<Highlight filename="Glass.svelte" code={ props.glass } />
 </Box>
