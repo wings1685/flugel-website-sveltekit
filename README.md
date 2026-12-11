@@ -6,20 +6,19 @@
 
 ## Tech Stack
 
-- SvelteKit 2.70.3 (SSG)
+- SvelteKit 3.2.0 (SSG)
 - TypeScript
 - Sass
 - ky
 - Valibot
 - Shiki
 
-2026/10/05 に 2.70.3 から 3.0.0 へ移行しました。
-
 ## Replaced Features
 
 - SolidStart から SvelteKit への翻訳（JSX → Svelte テンプレート、Signal → Runes）
 - Meta 生成機構を SvelteKit に合わせた上で適用（Solid JSX → Svelte テンプレート）
 - Shiki コードの色付け実行を +page.server.ts でビルド時に生成、クライアント時の実行なし
+- Performance タブで、トップアクセス・リンク遷移・戻る進む遷移の LCP を計測
 
 ## Replaced Festival Repositories
 
@@ -36,6 +35,7 @@
 - [同一サイトの 9 フレームワークパターンでのリプレイス祭](https://wings.hatenablog.com/entry/replaceFestival)
 - [Meta 生成機構祭](https://wings.hatenablog.com/entry/metaFestival)
 - [SvelteKit 3 への移行探訪記](https://wings.hatenablog.com/entry/journeyToSvelteKit3)
+- [Astro の MPA / SPA で Performance タブでの数値に差は出るだろうか](https://wings.hatenablog.com/entry/AstroMPAvSPA)
 
 ## Folder Map
 
