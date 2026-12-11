@@ -22,6 +22,19 @@ export const codes = {
 &lt;/script&gt;
 &lt;i class={ \`icon fa-solid fa-\${icons[props.type]}\` }&gt;&lt;/i&gt;
 `,
+	types: `import type { HTMLAttributes } from "svelte/elements";
+
+export type DomAttributes = {
+  div: HTMLAttributes<HTMLDivElement>;
+  section: HTMLAttributes<HTMLElement>;
+  a: HTMLAttributes<HTMLAnchorElement>;
+  h: HTMLAttributes<HTMLHeadingElement>;
+  p: HTMLAttributes<HTMLParagraphElement>;
+  ul: HTMLAttributes<HTMLUListElement>;
+};
+
+export type Sizes = 'small' | 'medium' | 'large' | 'extrasmall' | 'extralarge' | 'none';
+export type Directions = 'left' | 'center' | 'right' | 'justify';`,
 	pageTitle: `&lt;script lang="ts"&gt;
   import { Icon } from "../Utils";
   import type { DeepGuard, DomAttributes } from "#lib/_global/types/types.ts";
@@ -41,19 +54,6 @@ export const codes = {
   &lt;/span&gt;
 &lt;/h1&gt;
 `,
-	types: `import type { HTMLAttributes } from "svelte/elements";
-
-export type DomAttributes = {
-  div: HTMLAttributes<HTMLDivElement>;
-  section: HTMLAttributes<HTMLElement>;
-  a: HTMLAttributes<HTMLAnchorElement>;
-  h: HTMLAttributes<HTMLHeadingElement>;
-  p: HTMLAttributes<HTMLParagraphElement>;
-  ul: HTMLAttributes<HTMLUListElement>;
-};
-
-export type Sizes = 'small' | 'medium' | 'large' | 'extrasmall' | 'extralarge' | 'none';
-export type Directions = 'left' | 'center' | 'right' | 'justify';`,
 	group: `type Props = DomAttributes['div'] & {
   direction?: Directions;
   marginSize?: Extract<Sizes, 'small' | 'medium' | 'large' | 'none'>;
