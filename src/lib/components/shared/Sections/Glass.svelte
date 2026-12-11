@@ -10,9 +10,9 @@
 		mini?: boolean;
 		isDark?: boolean;
 	} & ((DomAttributes['div'] & {
-		as: 'div';
+		as?: 'div';
 	}) | (DomAttributes['section'] & {
-		as?: 'section';
+		as: 'section';
 	}) | (DomAttributes['a'] & {
 		as: 'a';
 		href: string;

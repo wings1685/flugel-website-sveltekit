@@ -7,9 +7,7 @@
 
 	const { selectedMonth, setSelectedMonth } = useStore('selectedMonth');
 
-	const handleClick = (e: Event, key: Months) => {
-		e.preventDefault();
-
+	const handleClick = (key: Months) => {
 		if (selectedMonth()) return;
 
 		setSelectedMonth(key);
@@ -17,6 +15,6 @@
 </script>
 <nav class="wrapper">
 	{#each Object.entries(monthData) as [key, name]}
-		<Glass as="div" mini isDark onclick={ (e: Event) => handleClick(e, key) } class="btn_nav" data-testid="btnNav">{ name }</Glass>
+		<Glass mini isDark onclick={ () => handleClick(key) } class="btn_nav" data-testid="btnNav">{ name }</Glass>
 	{/each}
 </nav>
