@@ -18,7 +18,7 @@ export default defineConfig({
 			adapter: adapter({
 				pages: 'build',
 				assets: 'build',
-				fallback: '/404/index.html'
+				fallback: '/404.html'
 			})
 		}),
 		yaml(),
